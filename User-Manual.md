@@ -53,22 +53,29 @@
 
 
 
-
-# Home 
-
-## **Nav Bar**
+# Nav Bar
 * The Nav Bar can be accessed by clicking on the hamburger icon in the top left-hand corner of any page. Once opened the nav bar will show clickable links to:
-    * [Home](#Home-Page)
+    * [Home](#Home)
     * [Local Businesses](#Local-Business-Finder)
     * My Budget
-        *[Log Your Spendings](#Log-Spendings)
-        *[Set Your Budget](#Budget-Plan-Page)
+        * [Log Your Spendings](#Log-Spendings)
+        * [Set Your Budget](#Budget-Plan-Page)
+    * [View Your Summary] (#View-Budget-Summary)
+
+
+![image](https://github.com/user-attachments/assets/a9d7f63d-27a3-4eb7-9c30-4356d00c9bd7)
+
+
 
 
 ***
 
 
-## [**Home Page**]
+
+
+# Home 
+
+## **Home Page**
 * If you are a returning user, the home page should display a series of graphs and charts visualizing your spending history and comparing it against your set budget goals. 
 
 
@@ -87,12 +94,34 @@
 ![image](https://github.com/user-attachments/assets/79c814a5-3a69-412f-a6dc-2a322261e432)
 
 
+
+
 ***
 
 
 
 
+# Local Business Finder
 
+
+
+
+***
+
+
+
+
+# Log Spendings
+
+
+
+
+***
+
+
+
+
+# View Budget Summary
 
 
 
