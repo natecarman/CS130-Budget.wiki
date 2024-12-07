@@ -1,4 +1,6 @@
-Welcome to the CS130-Budget User Manual!
+# Welcome to the CS130-Budget User Manual!
+* This Manual Outlines all instructions and information required to navigate and operate your very own _Clever Cash_ budgeting account
+
 # Account Creation
 
 ## **Login Page**
@@ -43,6 +45,42 @@ Welcome to the CS130-Budget User Manual!
     * The _"Back to Budget Plans"_ button will take you back to the Budget Plan tab if you wish to reenter your monthly income. (This can be changed after budget confirmation if desired).
 
 ![image](https://github.com/user-attachments/assets/20d45a0b-1bb1-4a03-8c1e-af8be4af9494)
+
+
+
+
+***
+
+
+
+
+# Home 
+
+## [**Home Page**]
+* If you are a returning user, the home page should display a series of graphs and charts visualizing your spending history and comparing it against your set budget goals. 
+
+
+![image](https://github.com/user-attachments/assets/04b2a7a1-d1c1-433c-8a5a-80b00a11b74e)
+
+
+    * The page will notify you if your spending has exceeded your set goals in any category
+
+
+![image](https://github.com/user-attachments/assets/3d6c263f-d18d-4b7b-bb5a-eb44d74fbe50)
+
+
+* If you are a new user, or have yet to input any expense data, the home page will display that you have "No expenses for the current month."
+
+
+![image](https://github.com/user-attachments/assets/79c814a5-3a69-412f-a6dc-2a322261e432)
+
+
+***
+
+
+## **Nav Bar**
+* The Nav Bar can be accessed by clicking on the hamburger icon in the top left-hand corner of any page. Once opened the nav bar will show clickable links to:
+    *[Home](#Home-Page)
 
 
 
