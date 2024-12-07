@@ -16,9 +16,9 @@ Welcome to the CS130-Budget User Manual!
 
 
 ## **Signup Page**
-* ** Start Saving **
+* **Start Saving**
     * Enter your desired username/email and matching passwords in the corresponding fields then select the _"Start Saving!"_ button to continue.
-* ** Back **
+* **Back**
     * The _"<- Back"_ button takes you back to the Login Page.
 
 
