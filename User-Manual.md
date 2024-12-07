@@ -53,7 +53,9 @@
 
 
 
-# Nav Bar
+# Navigation
+
+## **Nav Bar**
 * The Nav Bar can be accessed by clicking on the hamburger icon in the top left-hand corner of any page. Once opened the nav bar will show clickable links to:
     * [Home](#Home)
     * [Local Businesses](#Local-Business-Finder)
@@ -64,6 +66,18 @@
 
 
 ![image](https://github.com/user-attachments/assets/a9d7f63d-27a3-4eb7-9c30-4356d00c9bd7)
+
+
+## **User-Icon**
+* Once signed in a circle should appear in the top right-hand corner of the page. This section contains:
+    * The _"Switch to Light/Dark Mode"_ button which will toggle the website theme between its light and dark modes.
+   
+    * The _"User Icon"_ button (The circle), which will provide _"Profile"_ and _"Logout"_ buttons:
+        *The _"Profile"_ button, when clicked, will navigate to the [Home Page](#Home)
+        *The _"Logout"_ button, when clicked, will sign the user out of their account and redirect to the [Login Page](#Login-Page).
+
+
+![image](https://github.com/user-attachments/assets/bbc5dedf-bf2b-42cb-8e1b-ddb1ecc21db4) 
 
 
 
@@ -128,7 +142,7 @@
 
 
 * **Input Manually**
-    * Selecting the _"Input Manually"_ button will open an expense report form. Enter a header, amount, category, and date for the purchase, then select the "Submit" button to log the expense
+    * Selecting the _"Input Manually"_ button will open an expense report form. Enter a header, amount, category, and date for the purchase, then select the "Submit" button to log the expense.
 
 
 ![image](https://github.com/user-attachments/assets/f4cac67e-ff1a-479c-8c57-cfff64bbcf8a)
@@ -145,7 +159,7 @@
 
 ## **Vizualization Page**
 * Using the two date picker buttons, select the desired time range you'd like to see from your logged purchase history (These buttons are automatically set to the start and end of the current month). Click the _"Submit"_ button to create data visualizations of your expenses.
-    * The checkboxes along the bottom of the expense summary window can be selected and de-selected to toggle which graphs and charts appear in your visualization
+    * The checkboxes along the bottom of the expense summary window can be selected and de-selected to toggle which graphs and charts appear in your visualization.
 
 
 ![image](https://github.com/user-attachments/assets/069f2040-a468-43d6-8fb9-8048f2d15587)
