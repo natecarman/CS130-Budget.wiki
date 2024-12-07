@@ -1,11 +1,11 @@
 Welcome to the CS130-Budget User Manual!
 
 # The Login Page:
-* "Log In" Button
-    * If you already have an account, enter your email/username and password into the associated fields and press the "Log In" button to access your account. Login can also be achieved through the **Google sign-in button**.
+* **"Log In" Button**
+    * If you already have an account, enter your email/username and password into the associated fields and press the _"Log In"_ button to access your account. Login can also be achieved through the _Google sign-in button_.
 
-* "Sign Up" Button
-    * If you do not have an account select the "Sign Up" button to navigate to the account creation process.
+* **"Sign Up" Button**
+    * If you do not have an account select the _"Sign Up"_ button to navigate to the account creation process.
 
 
 ![image](https://github.com/user-attachments/assets/558d3044-9427-4015-8e79-c61ce2357689)
@@ -13,7 +13,7 @@ Welcome to the CS130-Budget User Manual!
 ***
 
 # Account Creation
-* Signup Page
+* **Signup Page**
 ** Enter your desired username/email and matching passwords in the corresponding fields then select the "Start Saving!" button to continue.
 
 ** The "<- Back" button takes you back to the Login Page.
