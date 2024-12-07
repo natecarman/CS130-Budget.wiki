@@ -1,6 +1,7 @@
 Welcome to the CS130-Budget User Manual!
+# Account Creation
 
-# The Login Page:
+## **The Login Page**
 * **"Log In" Button**
     * If you already have an account, enter your email/username and password into the associated fields and press the _"Log In"_ button to access your account. Login can also be achieved through the _Google sign-in button_.
 
@@ -14,8 +15,7 @@ Welcome to the CS130-Budget User Manual!
 ***
 
 
-# Account Creation
-* **Signup Page**
+## **Signup Page**
     * Enter your desired username/email and matching passwords in the corresponding fields then select the _"Start Saving!"_ button to continue.
 
     * The _"<- Back"_ button takes you back to the Login Page.
@@ -25,7 +25,7 @@ Welcome to the CS130-Budget User Manual!
 
 ***
 
-* **Budget Plan**
+## **Budget Plan Page**
     * Enter your monthly income and click the _"Make My Plan"_ button to start building
 
 
@@ -33,7 +33,7 @@ Welcome to the CS130-Budget User Manual!
 
 ***
 
-* **Confirm Plan**
+## **Confirm Plan Page**
     * Adjust Sliders in each desired category to increase or decrease your set budget goal for each type of expense. Click the _"Confirm Budget Plan"_ button to complete the sign-in process and navigate to the home page.
 
     * The _"Back to Budget Plans"_ button will take you back to the Budget Plan tab if you wish to reenter your monthly income. (This can be changed after budget confirmation if desired).
