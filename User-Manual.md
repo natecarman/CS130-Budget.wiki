@@ -103,6 +103,12 @@
 
 # Local Business Finder
 
+## **Local Business Page**
+* To use the local business finder, click the _"Get My Location"_ button. Once clicked the Local Business Finder will pull up businesses near you, marking any chain stores to encourage local business shopping.
+
+
+![image](https://github.com/user-attachments/assets/fa31e352-f66a-48aa-935a-1bcda31f92bc)
+
 
 
 
@@ -113,6 +119,20 @@
 
 # Log Spendings
 
+## **Log Spending Page**
+* **Upload Receipt**
+    * Selecting the _"Upload Receipt"_ button will open the receipt file submission input. The log spending page starts with this option open. Select the _"Choose File"_ button and then select the desired receipt image from your file explorer to upload. Once you've chosen the desired file, click the _"Submit"_ button to log the receipt expense info.
+
+
+![image](https://github.com/user-attachments/assets/49c95527-840c-4327-966c-509fbdb9e9bb)
+
+
+* **Input Manually**
+    * Selecting the _"Input Manually"_ button will open an expense report form. Enter a header, amount, category, and date for the purchase, then select the "Submit" button to log the expense
+
+
+![image](https://github.com/user-attachments/assets/f4cac67e-ff1a-479c-8c57-cfff64bbcf8a)
+
 
 
 
@@ -122,6 +142,14 @@
 
 
 # View Budget Summary
+
+## **Vizualization Page**
+* Using the two date picker buttons, select the desired time range you'd like to see from your logged purchase history (These buttons are automatically set to the start and end of the current month). Click the _"Submit"_ button to create data visualizations of your expenses.
+    * The checkboxes along the bottom of the expense summary window can be selected and de-selected to toggle which graphs and charts appear in your visualization
+
+
+![image](https://github.com/user-attachments/assets/069f2040-a468-43d6-8fb9-8048f2d15587)
+
 
 
 
