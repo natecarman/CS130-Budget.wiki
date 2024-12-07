@@ -20,7 +20,6 @@ Welcome to the CS130-Budget User Manual!
 
     * The _"<- Back"_ button takes you back to the Login Page.
 
-***
 
 ![image](https://github.com/user-attachments/assets/0979c58d-c071-49fa-9b4a-78fe51f6387b)
 
