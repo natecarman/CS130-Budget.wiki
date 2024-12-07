@@ -68,8 +68,8 @@
 ![image](https://github.com/user-attachments/assets/a9d7f63d-27a3-4eb7-9c30-4356d00c9bd7)
 
 
-## **User-Icon**
-* Once signed in a circle should appear in the top right-hand corner of the page. This section contains:
+## **Profile / Signout / Theme**
+* Once signed in, a circle should appear in the top right-hand corner of the page. This section contains:
     * The _"Switch to Light/Dark Mode"_ button which will toggle the website theme between its light and dark modes.
    
     * The _"User Icon"_ button (The circle), which will provide _"Profile"_ and _"Logout"_ buttons:
