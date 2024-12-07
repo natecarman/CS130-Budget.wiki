@@ -7,11 +7,10 @@ Welcome to the CS130-Budget User Manual!
 * "Sign Up" Button
     * If you do not have an account select the "Sign Up" button to navigate to the account creation process.
 
+
 ![image](https://github.com/user-attachments/assets/558d3044-9427-4015-8e79-c61ce2357689)
 
-
 ***
-
 
 # Account Creation
 * Signup Page
