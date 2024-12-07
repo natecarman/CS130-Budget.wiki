@@ -20,9 +20,11 @@ Welcome to the CS130-Budget User Manual!
 
     * The _"<- Back"_ button takes you back to the Login Page.
 
+***
 
 ![image](https://github.com/user-attachments/assets/0979c58d-c071-49fa-9b4a-78fe51f6387b)
 
+***
 
 * **Budget Plan**
     * Enter your monthly income and click the _"Make My Plan"_ button to start building
@@ -30,11 +32,12 @@ Welcome to the CS130-Budget User Manual!
 
 ![image](https://github.com/user-attachments/assets/dac3b2ab-28ee-4c8e-84c9-f4bdbb909907)
 
+***
 
 * **Confirm Plan**
     * Adjust Sliders in each desired category to increase or decrease your set budget goal for each type of expense. Click the _"Confirm Budget Plan"_ button to complete the sign-in process and navigate to the home page.
 
-** The _"Back to Budget Plans"_ button will take you back to the Budget Plan tab if you wish to reenter your monthly income. (This can be changed after budget confirmation if desired).
+    * The _"Back to Budget Plans"_ button will take you back to the Budget Plan tab if you wish to reenter your monthly income. (This can be changed after budget confirmation if desired).
 
 ![image](https://github.com/user-attachments/assets/20d45a0b-1bb1-4a03-8c1e-af8be4af9494)
 
