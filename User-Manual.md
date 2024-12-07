@@ -60,7 +60,7 @@
     * My Budget
         * [Log Your Spendings](#Log-Spendings)
         * [Set Your Budget](#Budget-Plan-Page)
-    * [View Your Summary] (#View-Budget-Summary)
+    * [View Your Summary](#View-Budget-Summary)
 
 
 ![image](https://github.com/user-attachments/assets/a9d7f63d-27a3-4eb7-9c30-4356d00c9bd7)
